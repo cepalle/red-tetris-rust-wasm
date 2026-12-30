@@ -1,5 +1,5 @@
 // Records what the V2 (TypeScript) engine does, for the V3 tests to compare
-// against. Copy it into a checkout of cepalle/red-tetris-v2 and run
+// against. Copy it into a checkout of cepalle/red-tetris-react-ts and run
 //   npx tsx generate.ts <this directory>
 import fs from 'node:fs';
 import { applyMove, createEmptyGrid, createInitialPlayerState, hasCollision, spawnNextPiece, tickPlayer, type MoveOutcome } from '@common/engine';

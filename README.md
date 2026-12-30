@@ -1,6 +1,6 @@
 # Red Tetris V4 — Pure Rust & WASM Edition
 
-[`cepalle/red-tetris-v3`](https://github.com/cepalle/red-tetris-v3) rewritten end-to-end in **Rust** and **WebAssembly** — zero Node.js, zero npm, and zero custom JavaScript. Even `runtime.js` is replaced by direct `web-sys` bindings in Rust.
+[`cepalle/red-tetris-elm-haskell`](https://github.com/cepalle/red-tetris-elm-haskell) rewritten end-to-end in **Rust** and **WebAssembly** — zero Node.js, zero npm, and zero custom JavaScript. Even `runtime.js` is replaced by direct `web-sys` bindings in Rust.
 
 ## What's New in V4
 
@@ -32,8 +32,8 @@ cargo run --release -p red-tetris-server
 ## Docker
 
 ```bash
-docker build -t red-tetris-v4 .
-docker run --rm -p 4433:4433 red-tetris-v4   # http://localhost:4433
+docker build -t red-tetris-rust-wasm .
+docker run --rm -p 4433:4433 red-tetris-rust-wasm   # http://localhost:4433
 ```
 
 ## Tests & Checks
