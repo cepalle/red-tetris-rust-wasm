@@ -1,4 +1,4 @@
-# Red Tetris V4 — Pure Rust & WASM Edition
+# Red Tetris — Pure Rust & WASM Edition
 
 [`cepalle/red-tetris-elm-haskell`](https://github.com/cepalle/red-tetris-elm-haskell) rewritten end-to-end in **Rust** and **WebAssembly** — zero Node.js, zero npm, and zero custom JavaScript. Even `runtime.js` is replaced by direct `web-sys` bindings in Rust.
 

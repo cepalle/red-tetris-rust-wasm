@@ -43,7 +43,7 @@ pub async fn serve(config: Config) -> std::io::Result<()> {
     let app = router(config.client_dir, hub);
     let addr = SocketAddr::from(([0, 0, 0, 0], config.port));
     let listener = tokio::net::TcpListener::bind(addr).await?;
-    println!("Red Tetris V4 listening on http://localhost:{}", config.port);
+    println!("Red Tetris (Rust & WASM) listening on http://localhost:{}", config.port);
     axum::serve(listener, app).await
 }
 

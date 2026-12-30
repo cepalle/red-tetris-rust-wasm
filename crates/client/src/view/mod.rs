@@ -22,7 +22,7 @@ pub fn view(model: &Model) -> VNode {
                 el(
                     "p",
                     vec![],
-                    vec![text("Waiting for WebSocket link to Red Tetris V4 server.")],
+                    vec![text("Waiting for WebSocket link to Red Tetris (Rust & WASM) server.")],
                 ),
             ],
         ),

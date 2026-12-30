@@ -50,7 +50,7 @@ fn marquee() -> VNode {
                 vec![class("marquee-line")],
                 vec![
                     board::preview(13, Some('T')),
-                    el("h1", vec![class("arcade")], vec![text("RED TETRIS V4")]),
+                    el("h1", vec![class("arcade")], vec![text("RED TETRIS")]),
                     board::preview(13, Some('I')),
                 ],
             ),
