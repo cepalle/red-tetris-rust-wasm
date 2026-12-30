@@ -1,0 +1,18 @@
+[package]
+name = "red-tetris-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+red-tetris-protocol.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+axum.workspace = true
+tokio.workspace = true
+futures-util.workspace = true
+rand.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+tokio-tungstenite.workspace = true
